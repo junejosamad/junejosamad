@@ -1,134 +1,152 @@
 ## 👨‍💻 About Me
 
 ```python
-class Zohad:
-    name        = "Zohad Khan"
+class AbdulSamad:
+    name        = "Abdul Samad"
     location    = "Islamabad, Pakistan 🇵🇰"
     university  = "Bahria University Islamabad"
     semester    = "6th Semester — Software Engineering"
-    
+
     currently_building = [
-        "NEXUS     — AI-powered Crypto Investment Intelligence Platform",
-        "InspectPro — Field Inspection Management System",
+        "OpenEDA  — RTL-to-GDSII Silicon Compiler from scratch in C++17",
+        "Syenrx   — Full-Stack Event Management & Registration Platform",
     ]
-    
-    interests = ["AI/ML", "Backend Development", "FinTech", "Web Engineering"]
-    
-    life_motto = "Build things that matter."
+
+    interests = ["Systems Programming", "Full-Stack Development", "EDA/VLSI", "Game Development", "AI/ML"]
+
+    life_motto = "Build deep. Build real."
 ```
 
 ---
 
 ## 🛠️ Tech Stack
 
+**Languages:**
+`C++` `Python` `TypeScript` `JavaScript` `Kotlin` `Java` `PHP`
 
+**Frameworks & Libraries:**
+`Next.js` `FastAPI` `Streamlit` `Pybind11` `OpenGL` `GLFW` `Tailwind CSS` `ShadCN`
+
+**Tools & Platforms:**
+`CMake` `Gradle` `GitHub Actions` `OpenMP` `SQLite` `SQL Server` `Google Calendar API`
 
 ---
 
 ## 🚀 Featured Projects
 
 <table>
-<tbody><tr>
+<tbody>
+<tr>
 <td>
 
-### 🪙 NEXUS
-> AI-Powered Cryptocurrency Investment Intelligence Platform
+### ⚡ OpenEDA — Byteflow Silicon Compiler
+> From-Scratch RTL-to-GDSII Physical Design Engine in C++17
 
-- 🤖 Anomaly detection via **Isolation Forest**
-- 💬 Sentiment analysis on crypto news
-- ⚡ **FastAPI** backend architecture
-- 📊 Real-time market intelligence
+- 🔬 Full VLSI pipeline: **Parse → Place → CTS → PDN → Route → GDSII**
+- 🧠 **Simulated Annealing** global placement with timing-driven wirelength opt
+- 🌲 **Clock Tree Synthesis** via Method of Means & Medians + CLKBUF insertion
+- 🗺️ **3D A\* Maze Router** with PathFinder negotiation & OpenMP acceleration
+- 🖥️ **OpenGL + GLFW** real-time hardware-accelerated visualizer
+- 🐍 **Pybind11** Python scripting shell for interactive pipeline control
+- 📦 Exports foundry-ready **GDSII II** binary with hierarchical SREF cells
 
-`Python` `FastAPI` `ML` `React`
+`C++17` `CMake` `OpenGL` `Pybind11` `OpenMP` `GDSII`
 
 </td>
 <td>
 
-### 🔍 InspectPro
-> Comprehensive Field Inspection Management System
+### 🎉 Syenrx
+> Full-Stack Event Management & Registration Platform
 
-- 📋 End-to-end inspection workflow
-- 🗂️ Backend-driven data management
-- 🏗️ Enterprise-level architecture
-- 📱 Field-ready design
+- 📅 End-to-end event creation, registration & admin panel
+- 👥 Individual & **team registrations** with dynamic form builder
+- 💳 Payment proof upload & admin verification workflow
+- 🔐 Role-based access — admin vs attendee scoped dashboards
+- 🧪 E2E test suite (`test_e2e_registration.py`) + API verification scripts
+- 🗄️ Normalized SQL schema with SQLite backend
 
-`Backend` `.NET` `SQL Server`
+`Next.js` `TypeScript` `FastAPI` `SQLite` `ShadCN` `Tailwind CSS`
 
 </td>
 </tr>
 <tr>
 <td>
 
-### 🐚 ZenoShell
-> AI-Augmented Linux Terminal — Fully Offline
+### 🗓️ Bahria Assignment Tracker
+> Automated LMS → Google Calendar Sync via GitHub Actions
 
-- 🗣️ Natural language → Linux command via **Ollama/Mistral**
-- 🎤 Offline voice assistant using **Whisper** + **Coqui TTS**
-- 🤖 AI error diagnosis & plain-English command explanations
-- 🔒 **100% local inference** — no API keys, no cloud, GPU-accelerated (CUDA)
+- 🤖 Scrapes **Bahria University LMS** assignments automatically
+- 📆 Creates **Google Calendar events** with 4-tier reminders (1440/180/60/15 min)
+- 🔁 Runs on a **6-hour schedule** via GitHub Actions CI/CD
+- 🗃️ SQLite fingerprint DB prevents duplicate calendar entries
+- 🔑 OAuth 2.0 Google integration with base64-encoded secret management
 
-`Python` `Whisper` `Ollama` `Mistral` `Coqui TTS` `PyTorch` `Fedora`
+`Python` `GitHub Actions` `Google Calendar API` `SQLite` `OAuth 2.0`
 
 </td>
 <td>
 
-### 📄 ResumeAI
-> Intelligent Full-Stack Recruitment Screening Platform
+### ⚔️ MythicVenture — A Hero's Quest
+> Android RPG Game (Kotlin)
 
-- 🧠 **spaCy NER** parses PDF & DOCX resumes in ~1.2s
-- 🎯 **TF-IDF + Cosine Similarity** ranks candidates vs job descriptions
-- 🔐 JWT-secured **11 REST API** endpoints (FastAPI)
-- 🗄️ 5-table normalized **3NF SQLite** schema with SQLAlchemy ORM
+- 📱 Native Android RPG built with **Kotlin**
+- 🏰 Mythic adventure with hero progression and level system
+- 🎮 Multiple versions: v1.01 release tag with iterative improvements
+- 🛠️ Gradle-based build with full Android project structure
 
-`Next.js` `FastAPI` `spaCy` `SQLite` `TF-IDF` `JWT` `ShadCN` `TypeScript`
+`Kotlin` `Android` `Gradle`
 
 </td>
 </tr>
 <tr>
 <td>
 
-### 🧠 LearnAI
-> AI Tutoring Platform with Brutalist Design
+### 🚀 SpaceShooter
+> Arcade-Style Game in C++
 
-- 🎨 Unique brutalist-inspired UI
-- 🤖 Google **Gemini API** integration
-- ⚛️ Built with **React**
-- 🔌 FastAPI backend
+- 🛸 Pilot a spaceship through hostile environments
+- 💥 Shoot down enemy ships and destroy obstacles
+- 🏆 Score-based progression with level completion
+- ⚡ Built entirely in C++ with OOP game architecture
 
-`React` `FastAPI` `Gemini API`
+`C++` `OOP` `Game Dev`
 
 </td>
 <td>
 
-### 🎓 FYP Automation System
-> Policy-Enforced Academic Lifecycle Platform — Bahria University
+### 🎓 FYP Management System
+> Academic Final Year Project Lifecycle Platform
 
-- 🔐 **7 RBAC roles** (Student → HOD) with JWT auth & scoped dashboards
-- 📋 **13 functional modules** — proposals, logbooks, defenses, marks, audit trail
-- 🤖 Defense scheduler automates panel formation & notifications in **< 1 hour**
-- 🚫 Hard system gates enforce **24 mandatory log entries** — no manual override
+- �� Full-stack FYP management (frontend + backend)
+- 🗂️ Structured proposal, logbook, and defense workflows
+- 📁 Document upload support for submissions
+- 🧑‍🎓 Role-aware dashboards for students and supervisors
 
-`React` `REST API` `SQL Server` `JWT` `RBAC` `SMTP`
+`JavaScript` `REST API` `SQL Server`
 
 </td>
 </tr>
-</tbody></table>
+</tbody>
+</table>
 
 ---
 
 ## 📊 GitHub Stats
 
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=junejosamad&show_icons=true&theme=tokyonight&hide_border=true" alt="Abdul Samad's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=junejosamad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
 ## 🎯 Current Focus
 
 ```
-[ NEXUS Platform       ] ████████████░░░░  75% — Deploying AI modules
-[ InspectPro Backend   ] ██████████░░░░░░  60% — API development
-[ React & .NET Skills  ] ████████░░░░░░░░  50% — Leveling up
-[ Cloud Architecture   ] ██████░░░░░░░░░░  40% — Exploring Appwrite & AWS
+[ OpenEDA Silicon Compiler ] ████████████░░░░  75% — Router & GDSII export
+[ Syenrx Platform          ] ██████████░░░░░░  60% — Payment & admin modules
+[ Android / Kotlin         ] ████████░░░░░░░░  50% — Leveling up mobile dev
+[ Full-Stack TypeScript    ] ██████░░░░░░░░░░  40% — Next.js + API mastery
 ```
 
 ---
@@ -136,8 +154,8 @@ class Zohad:
 ## 🏆 Highlights
 
 - 🎓 Software Engineering @ **Bahria University Islamabad** (6th Semester)
-- 🤖 Backend & AI Developer — building production-level intelligent systems
-- 🎓 Built **FYP Automation System** — 13-module enterprise platform replacing manual academic workflows for BU with full RBAC, automated scheduling, and policy-enforced stage gates
-- 🐚 Built **ZenoShell** — fully offline AI terminal with voice NLP (Whisper + Mistral + Coqui TTS, 100% local)
-- 📄 Built **ResumeAI** — full-stack NLP recruitment platform with spaCy NER & TF-IDF cosine similarity matching
-- 📈 Implementing **Isolation Forest** anomaly detection for real-world crypto market intelligence (NEXUS)
+- ⚡ Built **OpenEDA** — a complete RTL-to-GDSII silicon compiler from scratch in C++17 with OpenGL visualizer and Python scripting shell (Pybind11)
+- 🎉 Built **Syenrx** — full-stack event management platform with team registrations, dynamic form builder, and payment verification
+- 🗓️ Built **Bahria Assignment Tracker** — GitHub Actions automation that syncs LMS assignments to Google Calendar with multi-tier reminders
+- 🎮 Built **MythicVenture** & **SpaceShooter** — native Android RPG (Kotlin) and C++ arcade game
+- 🌐 25+ repositories spanning **C++**, **Python**, **TypeScript**, **Kotlin**, **PHP**, and **Java**
